@@ -1,5 +1,5 @@
 ---
-title: Developer Intern
+title: IoT Developer Intern
 organization: IRIT (Computer Science Research Institute of Toulouse)
 orga-url: https://www.irit.fr/
 date: 2025-03-10
