@@ -3,9 +3,7 @@ title: Home
 layout: home
 ---
 
-Bonjour, je suis **étudiant en informatique** en 3ème année de BUT à l’IUT de Blagnac en France.
-Je suis passionné par les jeux vidéo et le **développement de jeux**, je fais également du Parkour sur mon temps libre.
+Bienvenue ! Je suis un alternant en **Informatique et Réseaux** à l'**ENSEEIHT** et chez **Airbus Defence and Space**.  
+Je suis aussi diplômé d'un **BUT Informatique** de l'**IUT de Blagnac**.
 
-Vous trouverez ci-dessous une sélection de mes [meilleurs projets](#best-work), ainsi que ma [formation](#education), mes [compétences](#skills) et mes [expériences professionnelles](#work-experience).  
-Vous trouverez d'autres projets que j'ai réalisé dans la section [Portfolio](/{{ page.lang }}/portfolio).  
-Vous pouvez accéder à mon CV depuis la section [CV](/{{ page.lang }}/cv).
+Enfin, je suis passionné par le **Développement de jeux vidéos**, j'adore le **Jeu de Rôle** (comme Donjons et Dragons) et je pratique également le **Parkour**.

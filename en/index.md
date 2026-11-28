@@ -3,9 +3,7 @@ title: Home
 layout: home
 ---
 
-Hello, I am a **Computer Science student** at the IUT of Blagnac in France, currently in my third year.
-I have a passion for video games and **game development**, and I am also an enthusiastic parkour practitioner.
+Welcome ! I am first-year **Computer Science and Networks** student at **ENSEEIHT** and an apprentice at **Airbus Defence and Space**.  
+I also hold a **Bachelor's degree** in **Computer Science** from Blagnac's IUT.
 
-Below, you will find a selection of my [best works](#best-work), along with my [education](#education), [skills](#skills), and [professional experience](#work-experience).  
-Additional **projects** are available in the [Portfolio](/{{ page.lang }}/portfolio) section.  
-My full **resume** can be found in the [Resume](/{{ page.lang }}/resume) section.
+I am passionate about **Game Development**, I love **TTRPGs** (like Dungeons and Dragons), and I'm an enthusiastic **Parkour** practitioner.
