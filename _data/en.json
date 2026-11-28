@@ -22,8 +22,11 @@
   },
   "header": {
     "hugo-thollon": "Hugo THOLLON",
-    "resume": "Resume",
-    "portfolio": "Portfolio"
+    "portfolio": "Projects",
+    "career": "Career",
+    "mobility": "Mobility",
+    "passions": "Passions",
+    "civic-engagement": "Civic Engagement"
   },
   "footer": {
     "contact-me": "Contact me:",

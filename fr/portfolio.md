@@ -1,5 +1,5 @@
 ---
 title: Projects
 layout: portfolio
-permalink: "/fr/portfolio"
+permalink: "/fr/projects"
 ---
