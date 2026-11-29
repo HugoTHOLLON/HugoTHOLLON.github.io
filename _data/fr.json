@@ -10,12 +10,25 @@
     "skills-title": "Mes compétences",
     "work-experience-title": "Mes expériences professionnelles"
   },
+  "career": {
+    "elevator-pitch": "Elevator Pitch",
+    "job-ad-section-title": "Offre d'emploi",
+    "job-ad-section-resume": "CV Personnalisé pour l'offre",
+    "job-ad-section-cover-letter": "Lettre de motivation personnalisée pour l'offre",
+    "job-ad-section-links": "Liens",
+    "tailored-resume-link": "CV Personnalisé",
+    "tailored-cover-letter-link": "Lettre Personnalisée",
+    "generic-resume-link": "CV générique",
+    "generic-linkedin-link": "LinkedIn",
+    "interview-section-title": "Entretiens avec des Professionnels",
+    "interview-context": "Les 2 professionnels sont des collègues de Airbus Defence and Space avec un background et experiences très différentes. Ils ont souhaités rester anonyme."
+  },
   "resume": {
+    "back-to-career": " Retour à la Carrière",
     "see-other-language": "Voir la version anglaise ",
     "version": "Version Française",
     "download-resume": "Télécharger le CV",
-    "resume-too-small": "Si le CV est trop petit, ",
-    "click-for-pdf-version": "cliquez ici pour voir la version pdf",
+    "click-for-pdf-version": "Aperçu PDF",
     "img-alt": "CV Hugo THOLLON"
   },
   "portfolio": {
@@ -33,6 +46,7 @@
     "contact-me": "Me contacter :",
     "mail": "hugo.thollon@gmail.com",
     "built-with": "Site fait avec %s et hébergé sur GitHub Pages.",
+    "ai-notice": "<b>Notice sur l'utilisation de l'IA</b> : La quasi totalité de ce site à été créé à la main. De l'IA a été utilisée pour corriger les textes du site et légèrement pour rédiger du code HTML/CSS/Jekyll.<br>AUCUNE IMAGE N'A ÉTÉ GÉNÉRÉE PAR IA.",
     "copyright": "©2025 Hugo THOLLON",
     "last-update": "Dernière mise à jour : %s"
   },

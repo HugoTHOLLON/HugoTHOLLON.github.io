@@ -10,11 +10,24 @@
     "skills-title": "My skills",
     "work-experience-title": "My work experience"
   },
+  "career": {
+    "elevator-pitch": "Elevator Pitch",
+    "job-ad-section-title": "Job Ad",
+    "job-ad-section-resume": "Tailored Resume",
+    "job-ad-section-cover-letter": "Tailored Cover Letter",
+    "job-ad-section-links": "Links",
+    "tailored-resume-link": "Tailored Resume",
+    "tailored-cover-letter-link": "Tailored Cover Letter",
+    "generic-resume-link": "Generic Resume",
+    "generic-linkedin-link": "LinkedIn",
+    "interview-section-title": "Interviews with Professionals",
+    "interview-context": "Both professionals are colleagues from Airbus Defence and Space with very different backgrounds. They wished to remain anonymous."
+  },
   "resume": {
+    "back-to-career": " Back to Career",
     "see-other-language": "See french version ",
     "download-resume": "Download Resume",
-    "resume-too-small": "If the resume is too small, ",
-    "click-for-pdf-version": "click here to view the pdf version",
+    "click-for-pdf-version": "Preview PDF",
     "img-alt": "Hugo THOLLON's resume"
   },
   "portfolio": {
@@ -32,6 +45,7 @@
     "contact-me": "Contact me:",
     "mail": "hugo.thollon@gmail.com",
     "built-with": "Built with %s and hosted on GitHub Pages.",
+    "ai-notice": "<b>AI Notice</b>: Most of this website was handmade. AI was primarily used to review and correct text, and occasionally to assist with specific HTML/CSS and Jekyll coding details.<br>NO IMAGES WERE AI-GENERATED.",
     "copyright": "©2025 Hugo THOLLON",
     "last-update": "Last updated: %s"
   },

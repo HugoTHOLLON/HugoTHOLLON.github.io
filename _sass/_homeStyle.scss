@@ -226,6 +226,19 @@ main {
             overflow-y: hidden;
           }
         }
+
+        &.icon-container {
+          margin-top: 30px;
+          justify-content: center;
+          display: flex;
+          gap: 30px;
+
+          .important-icon {
+            border-radius: 10px;
+            width: 50px;
+            height: 50px;
+          }
+        }
       }
     }
   }
@@ -531,9 +544,189 @@ main {
 
 /* #################################################################################
 ####################################################################################
+################################ Elevator Pitch ####################################
+####################################################################################
+################################################################################# */
+
+.elevator-pitch {
+  .video-container {
+    align-self: flex-start;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    max-width: 700px;
+    aspect-ratio: 16/9;
+    justify-content: center;
+    margin: auto;
+    .video {
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+
+/* #################################################################################
+####################################################################################
+##################################### Job Ad #######################################
+####################################################################################
+################################################################################# */
+
+#job-ad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  padding-left: 20px;
+  padding-right: 20px;
+
+  .ad-description {
+    box-sizing: border-box;
+    z-index: 1;
+    width: 100%;
+    max-width: 1250px;
+    padding: 20px;
+    border-radius: 10px;
+    border: solid rgb(67, 166, 190) 4px;
+
+    a:link,
+    a:visited {
+      color: white;
+    }
+  }
+
+  .resume-container {
+    box-sizing: border-box;
+    z-index: 1;
+    width: 100%;
+    max-width: 700px;
+    padding: 20px;
+
+    img {
+      width: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .cover-letter-container {
+    box-sizing: border-box;
+    z-index: 1;
+    width: 100%;
+    max-width: 700px;
+    padding: 20px;
+    .cover-letter-pdf {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+    }
+  }
+
+  .links-btn-container {
+    z-index: 1;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: 40px;
+    row-gap: 20px;
+
+    .link-btn {
+      margin-top: 10px;
+      padding: 15px 20px;
+
+      width: fit-content;
+      border: solid #2ad0f8 4px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      background-color: #31bcf4;
+
+      overflow: hidden;
+      z-index: 1;
+      color: #f1f1f1;
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+
+      transition: background-color 0.7s;
+
+      .svg-icon {
+        z-index: inherit;
+        width: 1.4rem;
+        height: 1.4rem;
+      }
+
+      .text {
+        z-index: inherit;
+        font-weight: bold;
+        position: relative;
+      }
+
+      .style-crystal {
+        z-index: 0;
+      }
+    }
+  }
+}
+
+/* #################################################################################
+####################################################################################
+################################### Interviews #####################################
+####################################################################################
+################################################################################# */
+
+#interviews {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+  .interview-context {
+    max-width: 1250px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .interviews-container {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    max-width: 1250px;
+    width: 100%;
+    height: fit-content;
+    padding: 20px;
+    gap: 20px;
+    .interview {
+      padding: 10px;
+
+      border-radius: 10px;
+      border: solid rgba(42, 208, 248, 1) 4px;
+
+      box-sizing: border-box;
+      width: 100%;
+      min-height: 100%;
+    }
+  }
+}
+
+/* #################################################################################
+####################################################################################
 ################################## Responsive ######################################
 ####################################################################################
 ################################################################################# */
+
+@media screen and (max-width: 900px) {
+  main {
+    #job-ad {
+      .links-btn-container {
+        flex-direction: column;
+      }
+    }
+  }
+}
 
 @media screen and (max-width: 800px) {
   main {
@@ -543,6 +736,11 @@ main {
 
       .profile-text {
         gap: 15px;
+      }
+    }
+    #interviews {
+      .interviews-container {
+        flex-direction: column;
       }
     }
   }

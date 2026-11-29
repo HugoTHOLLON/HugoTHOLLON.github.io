@@ -14,22 +14,45 @@
 {% endif %}
 
 <section class="resume">
-
-  <a class="other-language" href="{{ urlPath }}">{{ string["see-other-language"] }} &rarr;</a>
-  <div class="resume-container">
-    <a
-      class="btn-download style-crystal-container"
-      href="/assets/pdf/{{ resumeFileName }}.pdf"
-      download>
+  <div class="btn-container">
+    <a class="back-career btn-download style-crystal-container" href="/{{page.lang}}/career#job-ad-cover-letter">
       {% include styleCrystals.html start=5 end=8 %}
       <div class="text">
-        {% include download-icon.svg %}
-        {{ string["download-resume"] }}
+        &larr;
+        {{ string["back-to-career"] }}
       </div>
     </a>
+    <a class="btn-download style-crystal-container" href="{{ urlPath }}">
+      {% include styleCrystals.html start=5 end=8 %}
+      <div class="text">
+        {% include eye-icon.svg %}
+        {{ string["see-other-language"] }}
+      </div>
+    </a>
+  </div>
+  <div class="resume-container">
+    <div class="btn-container">
+      <a
+        class="btn-download style-crystal-container"
+        href="/assets/pdf/{{ resumeFileName }}.pdf"
+        target="_blank">
+        {% include styleCrystals.html start=5 end=8 %}
+        <div class="text">
+          {% include eye-icon.svg %}
+          {{ string["click-for-pdf-version"] }}
+        </div>
+      </a>
 
-    <div class="alt-pdf-view">{{ string["resume-too-small"] }}
-      <a href="/assets/pdf/{{ resumeFileName }}.pdf" target="_blank">{{ string["click-for-pdf-version"] }}</a>.
+      <a
+        class="btn-download style-crystal-container"
+        href="/assets/pdf/{{ resumeFileName }}.pdf"
+        download>
+        {% include styleCrystals.html start=5 end=8 %}
+        <div class="text">
+          {% include download-icon.svg %}
+          {{ string["download-resume"] }}
+        </div>
+      </a>
     </div>
 
     <img

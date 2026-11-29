@@ -61,6 +61,8 @@ collections:
     output: false
   education:
     output: false
+  interviews:
+    output: false
 
 defaults:
   # No layout for the game
@@ -110,6 +112,22 @@ defaults:
       type: "work_experience"
     values:
       lang: "fr"
+
+  # Default for all interview items in English
+  - scope:
+      path: "_interviews/en"
+      type: "interviews"
+    values:
+      lang: "en"
+      order: 100
+
+  # Default for all interview items in French
+  - scope:
+      path: "_interviews/fr"
+      type: "interviews"
+    values:
+      lang: "fr"
+      order: 100
 
   # Make the paths for posts shorter
   - scope:

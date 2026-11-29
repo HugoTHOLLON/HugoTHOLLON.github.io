@@ -27,10 +27,50 @@ main {
       margin-right: 10px;
     }
 
+    .btn-container {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+    }
+
+    .btn-download {
+      padding: 15px 15px;
+
+      width: fit-content;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+      background-color: #31bcf4;
+
+      overflow: hidden;
+      z-index: 1;
+
+      transition: background-color 0.7s;
+
+      .text {
+        display: flex;
+        color: #f1f1f1;
+        font-weight: bold;
+        position: relative;
+        align-items: center;
+        gap: 10px;
+
+        .svg-icon {
+          width: 20px;
+          height: 20px;
+        }
+      }
+
+      .style-crystal {
+        z-index: 0;
+      }
+    }
+
     .resume-container {
       display: flex;
       flex-direction: column;
       padding: 20px;
+      margin-top: 20px;
 
       border-radius: 10px;
       border: solid rgba(42, 208, 248, 1) 4px;
@@ -40,40 +80,6 @@ main {
       width: 900px;
 
       font-size: 1.05rem;
-
-      .btn-download {
-        padding: 15px 15px;
-
-        width: fit-content;
-        border-radius: 8px;
-        text-decoration: none;
-        font-size: 1rem;
-        background-color: #31bcf4;
-
-        align-self: flex-end;
-        overflow: hidden;
-        z-index: 1;
-
-        transition: background-color 0.7s;
-
-        .text {
-          display: flex;
-          color: #f1f1f1;
-          font-weight: bold;
-          position: relative;
-          align-items: center;
-          gap: 10px;
-
-          .svg-icon {
-            width: 20px;
-            height: 20px;
-          }
-        }
-
-        .style-crystal {
-          z-index: 0;
-        }
-      }
 
       .alt-pdf-view {
         margin-top: 20px;

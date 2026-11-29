@@ -1,0 +1,115 @@
+---
+  layout: default
+  stylesheet: /assets/css/home.css
+  scripts: |
+    <script src="/assets/js/displayElementOnScroll.js"></script>
+---
+
+{% assign string = site.data[page.lang].career %}
+
+<!-- ----------------------------------------------------------------------------
+  --------------------------------------------------------------------------------
+  ---------------------------------- Section 1 -----------------------------------
+  --------------------------------------------------------------------------------
+  ----------------------------------------------------------------------------- -->
+<section class="section white-section elevator-pitch">
+  <div class="section-title">{{ string["elevator-pitch"] }}</div>
+
+  <div class="video-container">
+    <iframe
+      class="video"
+      src="https://www.youtube.com/embed/hZzEoLcLsrs?mute=1"
+      title="Core S3 Demo"
+      frameborder="0"
+      allow="encrypted-media; picture-in-picture"
+      allowfullscreen></iframe>
+  </div>
+</section>
+<!-- ----------------------------------------------------------------------------
+  --------------------------------------------------------------------------------
+  ---------------------------------- Section 2 -----------------------------------
+  --------------------------------------------------------------------------------
+  ----------------------------------------------------------------------------- -->
+<section class="section crystal-section job-ad" id="job-ad">
+  <div class="section-background style-crystal-container style-crystal-always-visible no-animation no-hover">
+    {% include styleCrystals.html start=9 end=16 %}
+  </div>
+
+  <div class="section-title">{{ string["job-ad-section-title"] }}</div>
+
+  <div class="ad-description">
+    {{ content }}
+  </div>
+  <div class="section-title">{{ string["job-ad-section-resume"] }}</div>
+  <div class="resume-container">
+    <img src="/assets/images/resume/Resume Hugo THOLLON CAM Job Ad.png" alt="Tailored Job Ad Resume">
+  </div>
+  <div class="section-title" id="job-ad-cover-letter">{{ string["job-ad-section-cover-letter"] }}</div>
+  <div class="cover-letter-container">
+    <iframe
+      class="cover-letter-pdf"
+      src="/assets/pdf/job-ad/Cover Letter Hugo THOLLON CAM Job Ad.pdf"
+      width="800"
+      height="500"></iframe>
+  </div>
+  <div class="section-title" id="job-ad-links">{{ string["job-ad-section-links"] }}</div>
+
+  <div class="links-btn-container">
+    <a
+      href="/assets/pdf/job-ad/Resume Hugo THOLLON CAM Job Ad.pdf"
+      target="_blank"
+      class="link-btn style-crystal-container">
+      {% include styleCrystals.html start=5 end=8 %}
+      {% include resume-icon.svg %}
+      <div class="text">
+        {{ string["tailored-resume-link"] }}
+      </div>
+    </a>
+    <a
+      href="/assets/pdf/job-ad/Cover Letter Hugo THOLLON CAM Job Ad.pdf"
+      target="_blank"
+      class="link-btn style-crystal-container">
+      {% include styleCrystals.html start=5 end=8 %}
+      {% include text-icon.svg %}
+      <div class="text">
+        {{ string["tailored-cover-letter-link"] }}
+      </div>
+    </a>
+    <a href="/{{ page.lang }}/resume" class="link-btn style-crystal-container">
+      {% include styleCrystals.html start=5 end=8 %}
+      {% include resume-icon.svg %}
+      <div class="text">
+        {{ string["generic-resume-link"] }}
+      </div>
+    </a>
+    <a
+      href="https://www.linkedin.com/in/hugo-thollon-70a842260/"
+      target="_blank"
+      class="link-btn style-crystal-container">
+      {% include styleCrystals.html start=5 end=8 %}
+      {% include linkedin-icon.svg %}
+      <div class="text">
+        {{ string["generic-linkedin-link"] }}
+      </div>
+    </a>
+  </div>
+</section>
+<!-- -----------------------------------------------------------------------------
+  --------------------------------------------------------------------------------
+  ---------------------------------- Section 3 -----------------------------------
+  --------------------------------------------------------------------------------
+  ----------------------------------------------------------------------------- -->
+<section class="section white-section interviews" id="interviews">
+  <div class="section-title">
+    {{ string["interview-section-title"] }}
+  </div>
+  <div class="interview-context">
+    {{ string['interview-context'] }}
+  </div>
+  <div class="interviews-container">
+    {% assign interview_items = site.interviews | where: "lang", page.lang | sort: "order" %}
+    {% for interview in interview_items %}
+      <div class="interview">{{ interview.content }}</div>
+    {% endfor %}
+  </div>
+</section>

@@ -71,6 +71,20 @@
         {{ content }}
       </div>
     </div>
+    <div class="wrapper icon-container">
+      <a href="https://www.enseeiht.fr" target="_blank">
+        <img
+          class="important-icon"
+          src="/assets/images/logo_n7.png"
+          alt="ENSEEIHT icon">
+      </a>
+      <a href="https://www.airbus.com/en/products-services/space" target="_blank">
+        <img
+          class="important-icon"
+          src="/assets/images/logo_airbus.ico"
+          alt="Airbus icon">
+      </a>
+    </div>
   </div>
 </section>
 <!-- ----------------------------------------------------------------------------
@@ -115,8 +129,8 @@
             {% assign endDate = post.end | date: dateFormat | default: string["date-default"] %}
 
             {% for month in months %}
-              {% assign startDate = startDate | replace: month['en'], month[page.lang] %}
-              {% assign endDate = endDate | replace: month['en'], month[page.lang] %}
+              {% assign startDate = startDate | replace: month['en'] , month[page.lang] %}
+              {% assign endDate = endDate | replace: month['en'] , month[page.lang] %}
             {% endfor %}
             {{ startDate }} - {{ endDate }}
           </div>
