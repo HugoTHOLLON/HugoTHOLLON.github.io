@@ -1,0 +1,15 @@
+---
+  layout: default
+  stylesheet: /assets/css/home.css
+  scripts: |
+    <script src="/assets/js/displayElementOnScroll.js"></script>
+---
+
+{% assign string = site.data[page.lang].mobility %}
+
+<section class="section crystal-section mobility" id="mobility">
+  <div class="section-background style-crystal-container style-crystal-always-visible no-animation no-hover">
+    {% include styleCrystals.html start=9 end=16 %}
+  </div>
+  <img src="/assets/images/mobility_plan_{{page.lang}}.webp" alt="My Mobility Plans">
+</section>

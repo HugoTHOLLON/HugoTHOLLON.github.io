@@ -4,7 +4,7 @@ layout: career
 permalink: "/en/career"
 ---
 
-<span style="color:red">**Before you read**</span>: The original Job Ad is in French and has been translated with AI.
+<span style="color:red">**Before you read**: The original Job Ad is in **French** and has been translated with AI.</span>
 
 ## [Full-Stack Developer – Geospatial & Mapping – Defence & Security – Toulouse](https://jobs.smartrecruiters.com/SopraSteria1/744000162073259-developpeur-se-fullstack-geospatial-cartographie-defense-securite-toulouse?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73){:target="\_blank"}
 
