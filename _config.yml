@@ -63,6 +63,8 @@ collections:
     output: false
   interviews:
     output: false
+  passions_list:
+    output: false
 
 defaults:
   # No layout for the game
@@ -125,6 +127,22 @@ defaults:
   - scope:
       path: "_interviews/fr"
       type: "interviews"
+    values:
+      lang: "fr"
+      order: 100
+
+  # Default for all passions_list items in English
+  - scope:
+      path: "_passions_list/en"
+      type: "passions_list"
+    values:
+      lang: "en"
+      order: 100
+
+  # Default for all passions_list items in French
+  - scope:
+      path: "_passions_list/fr"
+      type: "passions_list"
     values:
       lang: "fr"
       order: 100
