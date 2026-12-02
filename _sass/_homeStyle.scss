@@ -607,8 +607,10 @@ main {
     padding: 20px;
 
     img {
+      border-radius: 10px;
       width: 100%;
       object-fit: contain;
+      cursor: zoom-in;
     }
   }
 
