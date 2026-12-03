@@ -65,6 +65,8 @@ collections:
     output: false
   passions_list:
     output: false
+  civic_engagements:
+    output: false
 
 defaults:
   # No layout for the game
@@ -146,6 +148,20 @@ defaults:
     values:
       lang: "fr"
       order: 100
+
+  # Default for all civic_engagements items in English
+  - scope:
+      path: "_civic_engagements/en"
+      type: "civic_engagements"
+    values:
+      lang: "en"
+
+  # Default for all civic_engagements items in French
+  - scope:
+      path: "_civic_engagements/fr"
+      type: "civic_engagements"
+    values:
+      lang: "fr"
 
   # Make the paths for posts shorter
   - scope:

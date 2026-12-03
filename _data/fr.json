@@ -31,6 +31,14 @@
     "click-for-pdf-version": "Aperçu PDF",
     "img-alt": "CV Hugo THOLLON"
   },
+
+  "passions": {
+    "passions-title": "Passions"
+  },
+  "civic-engagement": {
+    "civic-title": "Engagements Civique",
+    "hours": "heures"
+  },
   "portfolio": {
     "see-project": "Voir le projet"
   },
