@@ -21,6 +21,12 @@
   <ul class="navbar-container">
     <li class="navbar-el style-crystal-container">
       {% include styleCrystals.html %}
+      <a href="/{{ page.lang }}">
+        {{ string["welcome"] }}
+      </a>
+    </li>
+    <li class="navbar-el style-crystal-container">
+      {% include styleCrystals.html %}
       <a href="/{{ page.lang }}/projects">
         {{ string["portfolio"] }}
       </a>

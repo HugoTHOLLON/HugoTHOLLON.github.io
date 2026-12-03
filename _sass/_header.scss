@@ -1,5 +1,5 @@
 $headerHeightClosed: 60px;
-$headerHeightOpened: 236px; // 60px + 52px + 52px + 52px + 10px + 10px
+$headerHeightOpened: 392px; // 60px + 52px + 52px + 52px +52px + 52px + 52px + 10px + 10px
 
 header {
   height: $headerHeightClosed;
@@ -202,7 +202,7 @@ header {
 //////////////////////////////////////////////////////////////////////////////
 //////////////////////////////////////////////////////////////////////////////
 
-@media screen and (max-width: 1160px) {
+@media screen and (max-width: 1300px) {
   .header {
     flex-direction: column;
 
