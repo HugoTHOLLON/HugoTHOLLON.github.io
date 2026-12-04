@@ -9,4 +9,4 @@ tags: ["Python", "Scikit-Learn", "Microsoft Office", "Excel", "SharePoint"]
 
 Developed a **Machine Learning Model** with **Python** to estimate production cost.  
 Conceived an **Excel tool** to optimize a data pipeline.  
-Create an **Interactive Dashboard** with **SharePoint** to quicken access to the different tools used every day by my team.
+Created an **Interactive Dashboard** with **SharePoint** to quicken access to the different tools used every day by my team.
